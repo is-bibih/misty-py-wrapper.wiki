@@ -1,12 +1,14 @@
+# Asset
+
 Get, set and delete Misty's audio, video and image files. The corresponding documentation for the API can be found at https://docs.mistyrobotics.com/misty-ii/rest-api/api-reference/#asset
 
 ## Implemented functions
 
-* [Get audio list](#Get-audio-list)
-* [Save audio](#Save-audio)
-* [Delete audio](#Delete-audio)
+* [Get audio list](##Get-audio-list)
+* [Save audio](##Save-audio)
+* [Delete audio](##Delete-audio)
 
-# Get audio list
+## Get audio list
 
 ```
 Robot.get_audio_list(self)
@@ -14,7 +16,7 @@ Robot.get_audio_list(self)
 
 Get list of Misty's saved audio files.
 
-# Save audio
+## Save audio
 
 ```
 Robot.save_audio(self, file_name: str, data: str = None, 
@@ -31,7 +33,7 @@ Parameters
 * immediately_apply (bool, default False): Indicates whether Misty should play the file immediately after saving it
 * overwrite_existing (bool, default False): Indicates whether the file should overwrite any existing files with the same name
 
-# Delete audio
+## Delete audio
 
 ```
 Robot.delete_audio(self, file_name: str)
