@@ -62,3 +62,19 @@ Robot.rename_slam_map(self, key: str, name: str)
 Paremeters
 * key (str): unique key identifier for map
 * name (str): new name for the map corresponding to key
+
+#### Start mapping
+
+Begin mapping for an area.
+
+```
+Robot.start_mapping(self)
+```
+
+#### Stop mapping
+
+Stop mapping process.
+
+```
+Robot.stop_mapping(self)
+```
