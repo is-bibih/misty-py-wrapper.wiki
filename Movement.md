@@ -52,26 +52,28 @@ Robot.head.move(self, pitch: float, roll: float, yaw: float,
 ```
 
 Either velocity of duration must be supplied (not both, not neither).
-        Valid ranges:
-            degrees:
-                pitch: -40 (up) to 26 (down)
-                roll: -40 (left) to 40 (right)
-                yaw: -81 (right) to 81 (left)
-            radians:
-                pitch: -0.1662 (up) to 0.6094 (down)
-                roll: -0.75 (left) to 0.75 (right)
-                yaw: -1.57 (right) to 1.57 (left)
-            position:
-                pitch: -5 (up) to 5 (down)
-                roll: -5 (left) to 5 (right)
-                yaw: 5 (right) to 5 (left)
-            Parameters
-                pitch (float): up/down position
-                roll (float): tilt ("ear to shoulder") position
-                yaw (float): left/right position
-                velocity (float, default 10): percentage of max velocity for movement
-                duration (float, default None): time in s for duration of movement
-                units (str, default 'degrees'): unit for position values ('degrees', 'radians' or 'position')
+        
+Valid ranges:
+* degrees:
+    * pitch: -40 (up) to 26 (down)
+    * roll: -40 (left) to 40 (right)
+    * yaw: -81 (right) to 81 (left)
+* radians:
+    * pitch: -0.1662 (up) to 0.6094 (down)
+    * roll: -0.75 (left) to 0.75 (right)
+    * yaw: -1.57 (right) to 1.57 (left)
+* position:
+    * pitch: -5 (up) to 5 (down)
+    * roll: -5 (left) to 5 (right)
+    * yaw: 5 (right) to 5 (left)
+
+Parameters
+* pitch (float): up/down position
+* roll (float): tilt ("ear to shoulder") position
+* yaw (float): left/right position
+* velocity (float, default 10): percentage of max velocity for movement
+* duration (float, default None): time in s for duration of movement
+* units (str, default 'degrees'): unit for position values ('degrees', 'radians' or 'position')
 
 ## Arm
 
